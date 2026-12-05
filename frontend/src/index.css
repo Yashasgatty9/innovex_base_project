@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:wght@400;600&display=swap');
+
+body {
+  font-family: "Tiro Devanagari Hindi", serif;
+  margin: 0;
+}
+
+.text-brown-800 { color: #4a2800; }
+.text-brown-700 { color: #774400; }
+.bg-yellow-50 { background-color: #fff9d6; }

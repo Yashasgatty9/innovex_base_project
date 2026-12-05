@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+requests
+openai
+google-cloud-firestore
+google-auth
+python-dotenv
+replicate
